@@ -10,7 +10,7 @@ window.DE.CONFIG = {
   APP_NAME: "Doodle Earth",
   VERSION: "1.0.0",
   // 本番では https://service17.github.io に固定
-  PUBLIC_URL: "https://service17.github.io/",
+  PUBLIC_URL: "https://guttyanneruuuuuu.github.io/service17/",
 
   // GA4 測定ID（差し替え可）
   GA4_ID: "G-XXXXXXXXXX",
